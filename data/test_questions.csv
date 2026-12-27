@@ -1,0 +1,31 @@
+id,question,scenario,expected_question_id,expected_label
+t001,What causes a model to overfit and perform worse on unseen data than its training set?,paraphrase,q023,Already asked
+t002,How do I stop a predictive model from simply memorizing its training examples?,paraphrase,q024,Already asked
+t003,What separates a Python tuple from a list when I need to change values?,paraphrase,q031,Already asked
+t004,How are learning with labeled examples and learning without labels different?,paraphrase,q017,Already asked
+t005,Why do people reserve some examples until after model training?,paraphrase,q022,Already asked
+t006,Can you explain the idea behind a machine improving from examples?,paraphrase,q016,Already asked
+t007,How does a generator produce items only when a program requests them?,paraphrase,q037,Already asked
+t008,Which search algorithm explores a graph one level at a time using a queue?,paraphrase,q006,Already asked
+t009,How do convolutional networks recognize visual patterns?,paraphrase,q070,Already asked
+t010,What is the role of backpropagation when training a neural net?,paraphrase,q064,Already asked
+t011,How does a model use rewards to learn which actions to take?,paraphrase,q018,Already asked
+t012,What does the middle value tell me about a set of observations?,paraphrase,q076,Already asked
+t013,Why can correlation between two measurements not establish cause and effect?,paraphrase,q057,Already asked
+t014,How should I interpret a p-value in a significance test?,paraphrase,q082,Already asked
+t015,How can I organize Python packages so one project does not affect another?,paraphrase,q039,Already asked
+t016,What does attention let a language model focus on in its input?,paraphrase,q072,Already asked
+t017,How does a confidence interval describe uncertainty about a population value?,paraphrase,q081,Already asked
+t018,What combination of past path cost and remaining estimate guides A-star?,paraphrase,q009,Already asked
+t019,How do L1 and L2 penalties shrink weights and help a model generalize?,related,,Related
+t020,What happens to test accuracy when a model is trained for too long?,related,,Related
+t021,How can I tune a forest of decision trees to avoid overfitting?,related,,Related
+t022,What measurements help compare the errors made by a classification model?,related,,Related
+t023,How can unsupervised learning group similar examples into clusters?,related,,Related
+t024,Why can a neural network training run become unstable with large updates?,related,,Related
+t025,What are some good weekend recipes for baking a chocolate cake?,unrelated,,Different
+t026,Which football team won the latest international tournament?,unrelated,,Different
+t027,How do I plan a relaxing trip to the mountains?,unrelated,,Different
+t028,What playlist should I use for a long morning commute?,unrelated,,Different
+t029,How can I grow tomatoes in a small balcony garden?,unrelated,,Different
+t030,What is the capital city of Portugal?,unrelated,,Different

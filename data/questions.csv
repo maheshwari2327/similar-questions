@@ -1,0 +1,89 @@
+id,category,question,answer
+q001,Artificial intelligence,What is artificial intelligence?,"Artificial intelligence is the field of building systems that perform tasks associated with human reasoning or perception, such as planning, language understanding, and decision making."
+q002,Artificial intelligence,How does a rule-based expert system make decisions?,"A rule-based expert system applies explicit if-then rules to facts in a knowledge base, often using an inference engine to select applicable rules."
+q003,Artificial intelligence,What is the difference between narrow AI and general AI?,"Narrow AI is designed for a bounded task, while general AI would flexibly perform a broad range of intellectual tasks at a human-like level."
+q004,Artificial intelligence,What does an intelligent agent do?,"An intelligent agent observes an environment and selects actions intended to achieve a goal, using its percepts and internal state."
+q005,Artificial intelligence,What is a search algorithm in AI?,"An AI search algorithm explores possible states or actions to find a path to a goal, often balancing solution quality with time and memory."
+q006,Artificial intelligence,How does breadth-first search explore a graph?,"Breadth-first search visits nodes level by level using a queue, so it finds a shortest path when every edge has equal cost."
+q007,Artificial intelligence,When is depth-first search useful?,"Depth-first search explores one branch as far as possible before backtracking, using little memory but not guaranteeing a shortest path."
+q008,Artificial intelligence,What is a heuristic in informed search?,A heuristic estimates the remaining cost from a state to a goal and helps a search algorithm prioritize promising states.
+q009,Artificial intelligence,How does A-star search choose which node to expand?,"A-star ranks a node by f(n) = g(n) + h(n), combining the cost already paid with a heuristic estimate of the remaining cost."
+q010,Artificial intelligence,What is a state space in problem solving?,A state space is the set of possible configurations of a problem together with the actions that connect those configurations.
+q011,Artificial intelligence,What does planning mean in artificial intelligence?,AI planning finds an ordered set of actions that transforms an initial state into one that satisfies a goal.
+q012,Artificial intelligence,What is constraint satisfaction?,A constraint satisfaction problem assigns values to variables while satisfying restrictions on which combinations of values are allowed.
+q013,Artificial intelligence,What is the minimax algorithm used for?,Minimax chooses a move in a two-player zero-sum game by assuming each player selects moves that optimize their own outcome.
+q014,Artificial intelligence,How can alpha-beta pruning speed up minimax?,"Alpha-beta pruning skips game-tree branches that cannot change the final minimax choice, reducing search without changing the result."
+q015,Artificial intelligence,What is a knowledge representation in AI?,"Knowledge representation encodes facts, relationships, and rules in a form a computer can use to reason about a domain."
+q016,Machine learning,What is machine learning?,Machine learning lets a computer learn patterns from example data and use those patterns to make predictions or decisions.
+q017,Machine learning,How do supervised and unsupervised learning differ?,"Supervised learning uses examples with known target labels, while unsupervised learning finds structure in data without target labels."
+q018,Machine learning,What is reinforcement learning?,"Reinforcement learning trains an agent to choose actions through interaction, using rewards or penalties to improve its long-term behavior."
+q019,Machine learning,What is a feature in a machine learning dataset?,A feature is an input variable that describes an example and is used by a model to make a prediction.
+q020,Machine learning,What is a target variable?,"The target is the outcome a supervised model is trained to predict, such as a class label or a numeric value."
+q021,Machine learning,What is the purpose of a training set?,A training set provides examples from which a model estimates its parameters or learns decision rules.
+q022,Machine learning,Why should data be split into training and test sets?,A held-out test set estimates how well a trained model generalizes to examples it did not use during fitting.
+q023,Machine learning,What is overfitting?,Overfitting occurs when a model memorizes quirks of its training examples and performs poorly on new data.
+q024,Machine learning,How can I reduce overfitting in a model?,"Use techniques such as regularization, simpler models, more representative data, early stopping, or cross-validation to limit memorization."
+q025,Machine learning,What does underfitting mean?,"Underfitting occurs when a model is too simple or insufficiently trained to capture important patterns, leading to poor performance on both training and new data."
+q026,Machine learning,What is cross-validation?,Cross-validation repeatedly trains and evaluates a model on different data folds to estimate performance more reliably.
+q027,Machine learning,What is regularization in machine learning?,"Regularization adds a penalty for model complexity to the training objective, encouraging solutions that are less likely to overfit."
+q028,Machine learning,What is the bias-variance trade-off?,The bias-variance trade-off describes balancing errors from overly simple assumptions against errors from sensitivity to training data.
+q029,Machine learning,Why do machine learning features need scaling?,Scaling puts numeric features on comparable ranges so distance-based and gradient-based algorithms are not dominated by large-valued features.
+q030,Machine learning,What is data leakage?,"Data leakage occurs when training uses information that would not be available at prediction time, producing misleading evaluation results."
+q031,Python,What is the difference between a Python list and a tuple?,"A list is mutable and can be changed after creation, while a tuple is immutable and is commonly used for fixed collections."
+q032,Python,How does a Python dictionary store data?,A dictionary stores key-value pairs and uses hashable keys to provide efficient lookup by key.
+q033,Python,When should I use a set in Python?,"Use a set for a collection of unique hashable values, especially when membership tests or duplicate removal are useful."
+q034,Python,What is a list comprehension?,A list comprehension is a compact expression that creates a list by transforming or filtering items from an iterable.
+q035,Python,What is the difference between == and is in Python?,"The == operator checks whether values are equal, whereas is checks whether two references point to the same object."
+q036,Python,How do Python functions return multiple values?,"A function can return a tuple of values, which callers can unpack into separate variables."
+q037,Python,What is a Python generator?,"A generator yields values lazily, producing each item on demand instead of storing the entire sequence in memory."
+q038,Python,How does a decorator work in Python?,"A decorator takes a function or class and returns a wrapped or modified version, commonly adding behavior without changing its body."
+q039,Python,What is the purpose of a virtual environment?,A virtual environment isolates a project's Python packages so they do not conflict with packages used by other projects.
+q040,Python,How should I handle exceptions in Python?,"Use try and except to handle specific expected failures, and allow unexpected errors to surface with useful context rather than hiding them."
+q041,Python,What does the with statement do?,"The with statement uses a context manager to reliably acquire and release resources such as files, even when an error occurs."
+q042,Python,What is the difference between a module and a package?,"A module is usually a Python file that defines code, while a package groups related modules under a shared namespace."
+q043,Python,Why are mutable default arguments risky?,"A mutable default object is created once and reused across calls, so changes can unexpectedly persist between function invocations."
+q044,Python,What does enumerate do in a loop?,"enumerate yields each item together with its zero-based index, avoiding manual counter management."
+q045,Python,How can I read a CSV file in Python?,"The standard csv module reads CSV rows without extra dependencies, while pandas provides convenient tabular loading and analysis."
+q046,Data science,What is data science?,"Data science combines data preparation, statistical reasoning, computing, and domain knowledge to answer questions or support decisions."
+q047,Data science,What are the main steps in a data analysis workflow?,"A typical workflow defines a question, gathers and cleans data, explores patterns, analyzes results, validates conclusions, and communicates findings."
+q048,Data science,What is exploratory data analysis?,"Exploratory data analysis summarizes and visualizes a dataset to discover distributions, relationships, anomalies, and data-quality issues."
+q049,Data science,Why is data cleaning important?,"Cleaning identifies and addresses missing, inconsistent, duplicated, or invalid values that could distort analysis and model results."
+q050,Data science,How should missing values be handled?,"First investigate why values are missing; then choose an appropriate deletion, imputation, or explicit missingness strategy and validate its effects."
+q051,Data science,What is a data outlier?,An outlier is an observation unusually distant from the rest of a distribution; it may indicate an error or a meaningful rare case.
+q052,Data science,What is feature engineering?,Feature engineering transforms or combines raw inputs into useful representations that help a model capture relevant patterns.
+q053,Data science,Why is a data visualization useful?,"A visualization makes patterns, comparisons, and potential anomalies easier to notice than inspecting raw values alone."
+q054,Data science,What is a data pipeline?,A data pipeline automates the movement and transformation of data through repeatable steps from source systems to a usable destination.
+q055,Data science,What does ETL stand for?,"ETL means extract, transform, and load: obtain data from sources, prepare it, and write it to a target system."
+q056,Data science,What is a data warehouse?,"A data warehouse stores integrated, structured historical data to support reporting and analytical queries."
+q057,Data science,What is the difference between correlation and causation?,"Correlation describes variables that change together, while causation means changes in one variable produce changes in another; correlation alone does not prove causation."
+q058,Data science,What is data normalization?,"In data preparation, normalization rescales values to a defined range or distribution so variables are easier to compare or use in models."
+q059,Data science,How can a dashboard help a team?,A dashboard presents selected measures and trends in one place so people can monitor activity and investigate changes.
+q060,Deep learning,What is deep learning?,Deep learning is machine learning that uses neural networks with multiple layers to learn increasingly complex representations from data.
+q061,Deep learning,What is an artificial neural network?,An artificial neural network is a model of connected computational units that combines inputs through weighted operations and nonlinear activations.
+q062,Deep learning,What does a neuron do in a neural network?,"A neuron combines its inputs with learned weights and a bias, then applies an activation function to produce an output."
+q063,Deep learning,Why are activation functions used?,"Activation functions introduce nonlinear behavior, allowing stacked network layers to model relationships beyond simple linear transformations."
+q064,Deep learning,What is backpropagation?,Backpropagation computes how a loss changes with network parameters by applying the chain rule from output layers back toward input layers.
+q065,Deep learning,What is gradient descent?,"Gradient descent updates model parameters in a direction that reduces the loss, using gradients and a chosen learning rate."
+q066,Deep learning,What does the learning rate control?,The learning rate controls the size of each optimization update; values that are too large can destabilize training and values that are too small slow it down.
+q067,Deep learning,What is an epoch during neural network training?,An epoch is one complete pass through the training dataset during model optimization.
+q068,Deep learning,What is a batch size?,Batch size is the number of training examples processed before a parameter update is calculated.
+q069,Deep learning,What is dropout in a neural network?,Dropout randomly disables some units during training to discourage reliance on specific pathways and help reduce overfitting.
+q070,Deep learning,What is a convolutional neural network good at?,"A convolutional neural network uses local filters and shared weights to learn spatial patterns, making it useful for image and signal tasks."
+q071,Deep learning,What does a recurrent neural network model?,A recurrent neural network processes sequences while maintaining a state that can carry information from earlier time steps.
+q072,Deep learning,What is an attention mechanism?,Attention lets a model assign different importance to input elements when creating a representation or generating an output.
+q073,Deep learning,What is a transformer model?,A transformer is a neural network architecture built around attention mechanisms that can process relationships across sequence positions efficiently.
+q074,Statistics,What is the difference between a population and a sample?,"A population is the full group of interest, while a sample is a subset observed to estimate properties of that group."
+q075,Statistics,What does the mean measure?,The arithmetic mean is the sum of numeric observations divided by their count and is sensitive to extreme values.
+q076,Statistics,When is the median more useful than the mean?,The median is the middle ordered value and is often more representative than the mean when data are skewed or contain outliers.
+q077,Statistics,What does standard deviation describe?,Standard deviation measures the typical spread of observations around their mean in the units of the original data.
+q078,Statistics,What is variance?,"Variance is the average squared deviation from the mean, describing dispersion while expressing distances in squared units."
+q079,Statistics,What is a probability distribution?,A probability distribution describes the possible values of a random variable and the probability associated with each value or range.
+q080,Statistics,What is a normal distribution?,A normal distribution is a symmetric bell-shaped probability distribution characterized by its mean and standard deviation.
+q081,Statistics,What is a confidence interval?,"A confidence interval is a range produced by a procedure that, over repeated samples, captures the true parameter at a stated rate."
+q082,Statistics,What does a p-value mean?,"A p-value is the probability, under a specified null hypothesis, of observing results at least as incompatible with that hypothesis as the data."
+q083,Statistics,What is a null hypothesis?,"A null hypothesis is a defined baseline claim, often representing no effect or no difference, that a statistical test evaluates against evidence."
+q084,Statistics,What is a Type I error?,"A Type I error occurs when a test rejects a null hypothesis that is actually true, corresponding to a false positive."
+q085,Statistics,What is a Type II error?,"A Type II error occurs when a test fails to reject a false null hypothesis, corresponding to a false negative."
+q086,Statistics,What is a sampling bias?,"Sampling bias occurs when the selection process systematically excludes or overrepresents parts of the population, making estimates unrepresentative."
+q087,Statistics,What is the central limit theorem?,"The central limit theorem says that under common conditions, the distribution of a sample mean approaches a normal distribution as sample size grows."
+q088,Statistics,What does statistical significance indicate?,Statistical significance means an observed result would be relatively unlikely under a chosen null model and threshold; it does not measure practical importance.
